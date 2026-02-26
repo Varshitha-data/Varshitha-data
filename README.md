@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👋 Hi, I'm Varshitha
 
-<!--
-**Varshitha-data/Varshitha-data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Aspiring Data Engineer
 
-Here are some ideas to get you started:
+I am building hands-on projects in SQL, Python, and Data Analysis to transition into Data Engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Projects
+
+###  Customer Segmentation (RFM Analysis)
+- Segmented customers using Recency, Frequency, Monetary metrics
+- Identified high-value and low-value customers
+
+###  E-commerce SQL Analysis
+- Analyzed revenue trends and customer behavior
+- Used SQL joins, aggregations, and grouping
+
+###  E-commerce Sales Analysis
+- End-to-end analysis using SQL and Python
+- Generated business insights and trends
+
+---
+
+##  Skills
+
+- SQL
+- Python
+- Data Analysis
+- Git & GitHub
+
+---
+
+## Goals
+
+- Learn Data Engineering tools (ETL, pipelines, cloud)
+- Build real-world data projects
+- Become a Data Engineer
+
+---
